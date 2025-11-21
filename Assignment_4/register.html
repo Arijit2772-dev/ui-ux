@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - TechFest 2024</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">TechFest 2024</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact & FAQs</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-title">Event Registration</h2>
+
+        <form class="registration-form">
+            <section class="form-section">
+                <h3>Personal Information</h3>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="">Select</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age *</label>
+                        <input type="number" id="age" name="age" min="15" max="30" required>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h3>College Information</h3>
+
+                <div class="form-group">
+                    <label for="college">College/University Name *</label>
+                    <input type="text" id="college" name="college" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="course">Course/Degree *</label>
+                        <input type="text" id="course" name="course" placeholder="e.g., B.Tech, M.Sc" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="year">Year of Study *</label>
+                        <select id="year" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">First Year</option>
+                            <option value="2">Second Year</option>
+                            <option value="3">Third Year</option>
+                            <option value="4">Fourth Year</option>
+                            <option value="5">Fifth Year</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="student-id">Student ID/Roll Number</label>
+                    <input type="text" id="student-id" name="student-id">
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h3>Event Selection</h3>
+
+                <div class="form-group">
+                    <label for="participation-type">Participation Type *</label>
+                    <select id="participation-type" name="participation-type" required>
+                        <option value="">Select Type</option>
+                        <option value="individual">Individual</option>
+                        <option value="team">Team</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="team-name">Team Name (if applicable)</label>
+                    <input type="text" id="team-name" name="team-name">
+                </div>
+
+                <div class="form-group">
+                    <label for="team-size">Team Size (if applicable)</label>
+                    <input type="number" id="team-size" name="team-size" min="2" max="6">
+                </div>
+
+                <div class="form-group">
+                    <label>Select Events (Check all that apply) *</label>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="codesprint" name="events" value="codesprint">
+                            <label for="codesprint">CodeSprint 2024</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="hacknova" name="events" value="hacknova">
+                            <label for="hacknova">HackNova</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="robowars" name="events" value="robowars">
+                            <label for="robowars">RoboWars</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="webwizards" name="events" value="webwizards">
+                            <label for="webwizards">Web Wizards</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="aichallenge" name="events" value="aichallenge">
+                            <label for="aichallenge">AI Challenge</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="ctf" name="events" value="ctf">
+                            <label for="ctf">Capture The Flag</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="uiux" name="events" value="uiux">
+                            <label for="uiux">UI/UX Design</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="pitchperfect" name="events" value="pitchperfect">
+                            <label for="pitchperfect">Pitch Perfect</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="esports" name="events" value="esports">
+                            <label for="esports">E-Sports</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="gamedeva" name="events" value="gamedev">
+                            <label for="gamedev">Game Development</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tshirt-size">T-Shirt Size *</label>
+                    <select id="tshirt-size" name="tshirt-size" required>
+                        <option value="">Select Size</option>
+                        <option value="xs">XS</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                        <option value="xxl">XXL</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h3>Additional Information</h3>
+
+                <div class="form-group">
+                    <label for="dietary">Dietary Restrictions</label>
+                    <input type="text" id="dietary" name="dietary" placeholder="Vegetarian, Vegan, Allergies, etc.">
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Previous TechFest Experience</label>
+                    <textarea id="experience" name="experience" rows="3"
+                              placeholder="Have you attended TechFest before? Any previous achievements?"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="special-requirements">Special Requirements/Accessibility Needs</label>
+                    <textarea id="special-requirements" name="special-requirements" rows="3"></textarea>
+                </div>
+
+                <div class="form-group checkbox-item">
+                    <input type="checkbox" id="accommodation" name="accommodation">
+                    <label for="accommodation">I need accommodation (Limited availability - $50/night)</label>
+                </div>
+
+                <div class="form-group checkbox-item">
+                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                    <label for="newsletter">Subscribe to updates and newsletters</label>
+                </div>
+
+                <div class="form-group checkbox-item">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms and conditions *</label>
+                </div>
+            </section>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Complete Registration</button>
+                <button type="reset" class="btn-secondary">Reset Form</button>
+            </div>
+
+            <p class="form-note">
+                <em>Registration fee: $25 for individual events, $50 for team events. Payment details will
+                be sent to your email after registration.</em>
+            </p>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 TechFest - University Technology Campus. All rights reserved.</p>
+    </footer>
+</body>
+</html>

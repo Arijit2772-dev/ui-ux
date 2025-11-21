@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now - Wanderlust Travels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Wanderlust Travels</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-title">Book Your Dream Vacation</h2>
+
+        <form class="booking-form">
+            <div class="form-section">
+                <h3>Personal Information</h3>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="adults">Number of Adults</label>
+                    <input type="number" id="adults" name="adults" min="1" max="10" value="2">
+                </div>
+
+                <div class="form-group">
+                    <label for="children">Number of Children</label>
+                    <input type="number" id="children" name="children" min="0" max="10" value="0">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Travel Details</h3>
+
+                <div class="form-group">
+                    <label for="destination">Destination *</label>
+                    <select id="destination" name="destination" required>
+                        <option value="">Select a destination</option>
+                        <option value="maldives">Maldives</option>
+                        <option value="paris">Paris, France</option>
+                        <option value="rome">Rome, Italy</option>
+                        <option value="switzerland">Switzerland</option>
+                        <option value="dubai">Dubai, UAE</option>
+                        <option value="bali">Bali, Indonesia</option>
+                        <option value="thailand">Thailand</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="package">Package Selection *</label>
+                    <select id="package" name="package" required>
+                        <option value="">Choose a package</option>
+                        <option value="tropical">Tropical Paradise - $1,299</option>
+                        <option value="european">European Delight - $1,899</option>
+                        <option value="alpine">Alpine Adventure - $2,199</option>
+                        <option value="desert">Desert Safari - $999</option>
+                        <option value="bali">Bali Cultural Experience - $1,099</option>
+                        <option value="thailand">Thailand Explorer - $1,499</option>
+                        <option value="australia">Australian Discovery - $2,799</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkin">Check-in Date *</label>
+                    <input type="date" id="checkin" name="checkin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkout">Check-out Date *</label>
+                    <input type="date" id="checkout" name="checkout" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="accommodation">Accommodation Type</label>
+                    <select id="accommodation" name="accommodation">
+                        <option value="standard">Standard Room</option>
+                        <option value="deluxe">Deluxe Room</option>
+                        <option value="suite">Suite</option>
+                        <option value="villa">Private Villa</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Additional Preferences</h3>
+
+                <div class="form-group">
+                    <label for="special">Special Requests</label>
+                    <textarea id="special" name="special" rows="4"
+                              placeholder="Any special requirements, dietary restrictions, or preferences..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="insurance" name="insurance">
+                    <label for="insurance">Add Travel Insurance (+$99)</label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                    <label for="newsletter">Subscribe to our newsletter for exclusive deals</label>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">Submit Booking</button>
+                <button type="reset" class="btn-secondary">Clear Form</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Wanderlust Travels. All rights reserved.</p>
+    </footer>
+</body>
+</html>

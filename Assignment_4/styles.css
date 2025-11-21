@@ -1,0 +1,1045 @@
+/* ===================================
+   GLOBAL STYLES & RESET
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* ===================================
+   CSS BOX MODEL DEMONSTRATION
+   =================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px; /* Box Model: Padding */
+}
+
+/* ===================================
+   NAVIGATION - FLEXBOX LAYOUT
+   =================================== */
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 0; /* Box Model: Padding */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Flexbox for Navigation Container */
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Class Selector */
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Flexbox for Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Pseudo-class: hover */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px; /* Box Model: Padding */
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Pseudo-element: before */
+.nav-links a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+/* Pseudo-class: hover with pseudo-element */
+.nav-links a:hover::before {
+    width: 80%;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+/* Pseudo-class: active */
+.nav-links a:active {
+    transform: translateY(0);
+}
+
+/* ===================================
+   HERO SECTION - FLEXBOX
+   =================================== */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 80px 20px; /* Box Model: Padding */
+    margin-bottom: 30px; /* Box Model: Margin */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px; /* Box Model: Margin */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: fadeInDown 1s ease;
+}
+
+/* Pseudo-element: first-letter */
+.hero-content h1::first-letter {
+    font-size: 1.2em;
+    color: #ffd700;
+}
+
+/* ===================================
+   ANIMATIONS
+   =================================== */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.event-date {
+    font-size: 1.5em;
+    margin-bottom: 10px; /* Box Model: Margin */
+}
+
+.event-venue {
+    font-size: 1.2em;
+    margin-bottom: 30px; /* Box Model: Margin */
+}
+
+/* Pseudo-classes: hover, focus */
+.cta-button {
+    display: inline-block;
+    background-color: #fff;
+    color: #667eea;
+    padding: 15px 40px; /* Box Model: Padding */
+    border-radius: 50px;
+    border: 3px solid transparent; /* Box Model: Border */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    border-color: #ffd700;
+}
+
+.cta-button:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 3px;
+}
+
+/* ===================================
+   PAGE TITLE
+   =================================== */
+.page-title {
+    color: #667eea;
+    font-size: 2.5em;
+    margin-bottom: 20px; /* Box Model: Margin */
+    padding-bottom: 10px; /* Box Model: Padding */
+    border-bottom: 4px solid #764ba2; /* Box Model: Border */
+    position: relative;
+}
+
+/* Pseudo-element: after */
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100px;
+    height: 4px;
+    background-color: #ffd700;
+}
+
+/* ===================================
+   SECTIONS - BOX MODEL
+   =================================== */
+section {
+    background-color: white;
+    padding: 30px; /* Box Model: Padding */
+    margin-bottom: 30px; /* Box Model: Margin */
+    border-radius: 10px;
+    border: 1px solid #e0e0e0; /* Box Model: Border */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Pseudo-class: hover */
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+section h2 {
+    color: #667eea;
+    margin-bottom: 20px; /* Box Model: Margin */
+    font-size: 2em;
+}
+
+section h3 {
+    color: #764ba2;
+    margin-bottom: 15px; /* Box Model: Margin */
+    font-size: 1.5em;
+}
+
+section p {
+    margin-bottom: 15px; /* Box Model: Margin */
+    text-align: justify;
+}
+
+/* Pseudo-element: first-line */
+section p:first-of-type::first-line {
+    font-weight: bold;
+    color: #667eea;
+}
+
+/* ===================================
+   HIGHLIGHT GRID - CSS GRID
+   =================================== */
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px; /* Box Model: Margin */
+}
+
+.highlight-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px; /* Box Model: Padding */
+    border-radius: 10px;
+    border: 3px solid transparent; /* Box Model: Border */
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Pseudo-class: nth-child */
+.highlight-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.highlight-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.highlight-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.highlight-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    border-color: #ffd700;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.highlight-card h3 {
+    color: white;
+    margin-bottom: 10px; /* Box Model: Margin */
+}
+
+/* ===================================
+   EVENTS LIST
+   =================================== */
+.events-section {
+    margin-bottom: 30px; /* Box Model: Margin */
+}
+
+.events-list {
+    margin-left: 30px; /* Box Model: Margin */
+}
+
+.events-list li {
+    margin-bottom: 20px; /* Box Model: Margin */
+    padding: 15px; /* Box Model: Padding */
+    background-color: #f8f9fa;
+    border-left: 4px solid #667eea; /* Box Model: Border */
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Pseudo-class: hover */
+.events-list li:hover {
+    background-color: #e8eaf6;
+    border-left-width: 8px;
+    padding-left: 20px;
+}
+
+/* Pseudo-class: nth-child (even/odd) */
+.events-list li:nth-child(even) {
+    border-left-color: #764ba2;
+}
+
+/* ===================================
+   TABLES
+   =================================== */
+.schedule-table,
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px; /* Box Model: Margin */
+    background-color: white;
+    border: 2px solid #667eea; /* Box Model: Border */
+}
+
+.schedule-table th,
+.results-table th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px; /* Box Model: Padding */
+    text-align: left;
+    font-weight: bold;
+}
+
+.schedule-table td,
+.results-table td {
+    padding: 12px 15px; /* Box Model: Padding */
+    border: 1px solid #ddd; /* Box Model: Border */
+}
+
+/* Pseudo-class: nth-child */
+.schedule-table tbody tr:nth-child(even),
+.results-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Pseudo-class: hover */
+.schedule-table tbody tr:hover,
+.results-table tbody tr:hover {
+    background-color: #e8eaf6;
+    transform: scale(1.01);
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+}
+
+/* Attribute Selector */
+table[class*="table"] {
+    transition: all 0.3s ease;
+}
+
+/* ===================================
+   REGISTRATION FORM - FLEXBOX & BOX MODEL
+   =================================== */
+.registration-form {
+    background-color: white;
+}
+
+.form-section {
+    margin-bottom: 30px; /* Box Model: Margin */
+    padding: 25px; /* Box Model: Padding */
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #667eea; /* Box Model: Border */
+}
+
+/* Flexbox for Form Rows */
+.form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 250px;
+}
+
+.form-group {
+    margin-bottom: 20px; /* Box Model: Margin */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px; /* Box Model: Margin */
+    font-weight: bold;
+    color: #333;
+}
+
+/* Pseudo-element: after for required fields */
+.form-group label[for]:has(+ input[required])::after,
+.form-group label[for]:has(+ select[required])::after {
+    content: ' *';
+    color: #e74c3c;
+}
+
+/* Attribute Selector: type */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px; /* Box Model: Padding */
+    border: 2px solid #ddd; /* Box Model: Border */
+    border-radius: 5px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+/* Pseudo-class: focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Pseudo-class: invalid */
+input:invalid:not(:focus),
+select:invalid:not(:focus) {
+    border-color: #e74c3c;
+}
+
+/* Pseudo-class: valid */
+input:valid,
+select:valid {
+    border-color: #27ae60;
+}
+
+/* Attribute Selector: disabled */
+input[disabled],
+select[disabled],
+textarea[disabled] {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* CSS Grid for Checkbox Grid */
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+/* Flexbox for Checkbox Items */
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    padding: 8px; /* Box Model: Padding */
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.checkbox-item:hover {
+    background-color: #e8eaf6;
+}
+
+/* Attribute Selector: type=checkbox */
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px; /* Box Model: Margin */
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* Flexbox for Form Actions */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px; /* Box Model: Margin */
+    flex-wrap: wrap;
+}
+
+/* Button Styles */
+.btn-primary,
+.btn-secondary {
+    padding: 12px 30px; /* Box Model: Padding */
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+/* Pseudo-class: hover */
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Pseudo-class: active */
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.form-note {
+    margin-top: 20px; /* Box Model: Margin */
+    padding: 15px; /* Box Model: Padding */
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107; /* Box Model: Border */
+    border-radius: 5px;
+}
+
+/* ===================================
+   PHOTO GALLERY - CSS GRID
+   =================================== */
+.gallery-subtitle {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 30px; /* Box Model: Margin */
+    color: #666;
+}
+
+/* CSS Grid for Photo Gallery */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    grid-auto-flow: dense;
+}
+
+.photo-item {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 3px solid transparent; /* Box Model: Border */
+    transition: all 0.3s ease;
+}
+
+/* Pseudo-class: nth-child for varying sizes */
+.photo-item:nth-child(3n) {
+    grid-column: span 1;
+}
+
+.photo-item:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    border-color: #667eea;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover img {
+    transform: scale(1.1);
+}
+
+.photo-caption {
+    padding: 15px; /* Box Model: Padding */
+}
+
+.photo-caption h4 {
+    color: #667eea;
+    margin-bottom: 5px; /* Box Model: Margin */
+}
+
+.photo-caption p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0;
+}
+
+/* ===================================
+   VIDEO & AUDIO SECTIONS - FLEXBOX
+   =================================== */
+.video-section,
+.audio-greeting {
+    text-align: center;
+}
+
+.video-container,
+.audio-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px; /* Box Model: Margin */
+    padding: 20px; /* Box Model: Padding */
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+/* Element Selector: video */
+video {
+    max-width: 100%;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    border: 3px solid #667eea; /* Box Model: Border */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Element Selector: audio */
+audio {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 50px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Pseudo-class: focus for media controls */
+video:focus,
+audio:focus {
+    outline: 3px solid #667eea;
+    outline-offset: 5px;
+}
+
+/* ===================================
+   CONTACT PAGE - CSS GRID & FLEXBOX
+   =================================== */
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px; /* Box Model: Margin */
+}
+
+.contact-card {
+    background-color: #f8f9fa;
+    padding: 25px; /* Box Model: Padding */
+    border-radius: 10px;
+    border-top: 4px solid #667eea; /* Box Model: Border */
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-card h3,
+.contact-card h4 {
+    color: #667eea;
+    margin-bottom: 15px; /* Box Model: Margin */
+}
+
+/* Attribute Selector: href */
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[href^="http"]::after {
+    content: " ↗";
+    font-size: 0.8em;
+}
+
+.social-media-list {
+    list-style: none;
+    margin: 0;
+}
+
+.social-media-list li {
+    margin-bottom: 8px; /* Box Model: Margin */
+}
+
+/* Flexbox for Social Links */
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin-top: 15px; /* Box Model: Margin */
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 10px 20px; /* Box Model: Padding */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 2px solid transparent; /* Box Model: Border */
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 4px 10px rgba(102, 126, 234, 0.4);
+    border-color: #ffd700;
+}
+
+/* ===================================
+   FAQs SECTION
+   =================================== */
+.faq-item {
+    margin-bottom: 25px; /* Box Model: Margin */
+    padding: 20px; /* Box Model: Padding */
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea; /* Box Model: Border */
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    background-color: #e8eaf6;
+    border-left-width: 8px;
+    padding-left: 25px;
+}
+
+.faq-item h3 {
+    color: #667eea;
+    margin-bottom: 10px; /* Box Model: Margin */
+}
+
+/* Pseudo-element: before for FAQ numbers */
+.faq-item h3::before {
+    content: "Q: ";
+    color: #764ba2;
+    font-weight: bold;
+}
+
+.faq-item ul {
+    margin-left: 25px; /* Box Model: Margin */
+    margin-top: 10px; /* Box Model: Margin */
+}
+
+/* ===================================
+   TEXT FORMATTING
+   =================================== */
+mark {
+    background-color: #ffeb3b;
+    padding: 2px 5px; /* Box Model: Padding */
+    border-radius: 3px;
+}
+
+strong, b {
+    color: #333;
+    font-weight: bold;
+}
+
+em, i {
+    font-style: italic;
+}
+
+u {
+    text-decoration: underline;
+    text-decoration-color: #667eea;
+    text-decoration-thickness: 2px;
+}
+
+/* Element Selector: a */
+a {
+    color: #667eea;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #764ba2;
+}
+
+/* Pseudo-class: visited */
+a:visited {
+    color: #9b59b6;
+}
+
+/* ===================================
+   FOOTER
+   =================================== */
+footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 20px; /* Box Model: Padding */
+    margin-top: 30px; /* Box Model: Margin */
+    border-radius: 10px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+/* Pseudo-element: before */
+footer::before {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #ffd700;
+    margin: 0 auto 15px;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   =================================== */
+
+/* Tablet Devices */
+@media (max-width: 992px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8em;
+    }
+
+    .highlight-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px; /* Box Model: Padding */
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 60px 20px; /* Box Model: Padding */
+    }
+
+    .hero-content h1 {
+        font-size: 2.2em;
+    }
+
+    .event-date {
+        font-size: 1.2em;
+    }
+
+    .event-venue {
+        font-size: 1em;
+    }
+
+    .cta-button {
+        padding: 12px 30px; /* Box Model: Padding */
+        font-size: 1em;
+    }
+
+    .page-title {
+        font-size: 2em;
+    }
+
+    section {
+        padding: 20px; /* Box Model: Padding */
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .social-links a {
+        text-align: center;
+    }
+
+    /* Table Responsiveness */
+    .schedule-table,
+    .results-table {
+        font-size: 0.9em;
+    }
+
+    .schedule-table td,
+    .results-table td {
+        padding: 8px; /* Box Model: Padding */
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.8em;
+    }
+
+    .logo {
+        font-size: 1.5em;
+    }
+
+    video {
+        border-width: 2px; /* Box Model: Border */
+    }
+
+    /* Make tables scrollable on very small screens */
+    .table-wrapper {
+        overflow-x: auto;
+    }
+}
+
+/* ===================================
+   PRINT STYLES
+   =================================== */
+@media print {
+    .navbar,
+    .cta-button,
+    .form-actions,
+    footer {
+        display: none;
+    }
+
+    section {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000; /* Box Model: Border */
+    }
+}
+
+/* ===================================
+   UTILITY CLASSES
+   =================================== */
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px; /* Box Model: Margin */
+}
+
+.mb-20 {
+    margin-bottom: 20px; /* Box Model: Margin */
+}
+
+.p-20 {
+    padding: 20px; /* Box Model: Padding */
+}
+
+/* ID Selector Example */
+#special-section {
+    background-color: #fff3cd;
+    border: 2px dashed #ffc107; /* Box Model: Border */
+}
+
+/* Pseudo-class: not */
+section:not(.video-section):not(.audio-greeting) {
+    /* Styles for sections except video and audio */
+}
+
+/* Pseudo-class: first-child, last-child */
+.events-list li:first-child {
+    border-top: 3px solid #ffd700;
+}
+
+.events-list li:last-child {
+    border-bottom: 3px solid #ffd700;
+}
+
+/* Attribute Selector: contains */
+[class*="btn"]:hover {
+    cursor: pointer;
+}
+
+/* Universal Sibling Combinator */
+h2 ~ p {
+    color: #555;
+}
+
+/* Adjacent Sibling Combinator */
+h3 + p {
+    margin-top: 10px; /* Box Model: Margin */
+}
+
+/* Child Combinator */
+.container > section {
+    /* Direct children only */
+}
+
+/* Descendant Combinator */
+.navbar a {
+    /* All anchor descendants */
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages - Wanderlust Travels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Wanderlust Travels</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html" class="active">Packages</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-title">Our Tour Packages</h2>
+
+        <table class="packages-table">
+            <thead>
+                <tr>
+                    <th>Package Name</th>
+                    <th>Destination</th>
+                    <th>Duration</th>
+                    <th>Base Price</th>
+                    <th>Final Price</th>
+                    <th>Includes</th>
+                </tr>
+            </thead>
+            <tbody id="packages-tbody">
+                <!-- Packages will be dynamically loaded by JavaScript -->
+                <tr>
+                    <td colspan="6" style="text-align: center;">Loading packages...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="package-note">
+            <p><em>Note: All prices are subject to availability and seasonal variations.
+            Additional charges may apply for extra luggage, visa fees, and travel insurance.</em></p>
+            <p><strong>Special Offer:</strong> <mark>Book before the end of this month and get 15% off!</mark></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Wanderlust Travels. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Exercises - Assignment 5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Programming Exercises</h1>
+
+        <!-- Exercise 1: Calculator -->
+        <section class="exercise">
+            <h2>Exercise 1: Simple Calculator</h2>
+            <p>Enter two numbers to perform basic arithmetic operations.</p>
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="Enter first number">
+                <input type="number" id="num2" placeholder="Enter second number">
+                <button onclick="calculate()">Calculate</button>
+            </div>
+            <div id="calc-result" class="result"></div>
+        </section>
+
+        <!-- Exercise 2: Array Operations -->
+        <section class="exercise">
+            <h2>Exercise 2: Array Operations</h2>
+            <p>Working with an array of 5 numbers: [45, 12, 78, 23, 67]</p>
+            <button onclick="arrayOperations()">Run Array Operations</button>
+            <div id="array-result" class="result"></div>
+        </section>
+
+        <!-- Exercise 3: Form Validation -->
+        <section class="exercise">
+            <h2>Exercise 3: Form Validation</h2>
+            <form id="validationForm" onsubmit="validateForm(event)">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <span class="error" id="name-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" placeholder="Enter your email">
+                    <span class="error" id="email-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" placeholder="Enter your age">
+                    <span class="error" id="age-error"></span>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="form-result" class="result success"></div>
+        </section>
+
+        <!-- Exercise 4: Student Object -->
+        <section class="exercise">
+            <h2>Exercise 4: Student Object Operations</h2>
+            <p>Performing operations on a student object.</p>
+            <button onclick="studentOperations()">Run Student Operations</button>
+            <div id="student-result" class="result"></div>
+        </section>
+
+        <!-- Exercise 5: Array Methods -->
+        <section class="exercise">
+            <h2>Exercise 5: Array Methods (filter, map, reduce)</h2>
+            <p>Working with array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</p>
+            <button onclick="arrayMethods()">Run Array Methods</button>
+            <div id="methods-result" class="result"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
